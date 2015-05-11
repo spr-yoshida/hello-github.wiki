@@ -79,14 +79,43 @@ $ git diff README.md
 
 ***
 
-### git branch
+### ブランチを操作する
+```
+# ブランチを一覧表示
+$ git branch
+```
 
-### git checkout -b
+```
+# ブランチを作成
+$ git branch MyBranch
+```
 
-### git merge
+```
+# ブランチを削除
+$ git branch -d MyBranch
+```
 
-### git log --graph
+```
+# ブランチを切り替える(masterブランチへ切り替える)
+$ git checkout master
+```
 
+```
+# ブランチを作成し、切り替える
+$ git checkout -b MyBranch
+```
+
+```
+# ブランチをmasterへ切り替える
+$ git checkout master
+# ブランチをマージする(MyBranchをmasterブランチへマージする)
+$ git merge --no-ff MyBranch
+```
+
+```
+# コミットログをグラフで表示する
+$ git log --graph
+```
 ***
 
 ### git reset
