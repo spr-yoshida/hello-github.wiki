@@ -83,6 +83,8 @@ $ git diff README.md
 ```
 # ブランチを一覧表示
 $ git branch
+# リモートブランチを含んだブランチ情報を表示
+$ git branch -a
 ```
 
 ```
@@ -126,12 +128,40 @@ $ git log --graph
 
 ***
 
-### git remote add
+### リモートリポジトリとのやりとり
 
-### git push
+```
+# リモートリポジトリの登録(originという名前でgit@github.com:XXX[GitHubのパス]を指定など)
+$git remote add リポジトリ名 リモートリポジトリのパス
+```
 
-***
+#### アップロード
+```
+# リモートリポジトリにローカルリポジトリの内容を送信(リモートリポジトリにローカルmasterブランチの内容を送信)
+$ git push origin master
+# ブランチを指定
+$ git push origin ローカルブランチ名:リモートブランチ名
+```
 
-### git clone
+#### クローン
+```
+# リモートリポジトリを取得
+$ git clone リモートリポジトリのパス
+```
 
-### git pull
+#### ダウンロード
+```
+# 最新のリモートリポジトリのブランチを取得
+$ git fetch origin リモートブランチ名
+# ログを確認
+$ git log FETCH_HEAD
+# 差分を確認
+$ git diff FETCH_HEAD
+# 問題がなければマージ
+$ git merge FETCH_HEAD
+```
+
+```
+# 最新のリモートリポジトリのブランチを取得しマージ*mergeまで同時にしてくれるので注意
+$ git pull origin リモートブランチ名
+```
