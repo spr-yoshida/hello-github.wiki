@@ -132,7 +132,14 @@ $ git log --graph
 
 ```
 # リモートリポジトリの登録(originという名前でgit@github.com:XXX[GitHubのパス]を指定など)
-$git remote add リポジトリ名 リモートリポジトリのパス
+$ git remote add リポジトリ名 リモートリポジトリのパス
+```
+
+```
+# リモートリポジトリの確認
+$ git remote -v
+# リモートリポジトリの再登録
+$ git remote set-url リポジトリ名 リモートリポジトリのパス
 ```
 
 #### アップロード
