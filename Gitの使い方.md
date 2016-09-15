@@ -14,6 +14,12 @@
 $ git --version
 ```
 
+## 最初にすること
+```
+$ git config --global user.name "user name"
+$ git config --global user.email user_name@example.com
+```
+
 ## Gitの設定を確認
 ```
 $ git config --list
