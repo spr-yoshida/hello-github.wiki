@@ -67,6 +67,11 @@ $ git log --pretty=short
 ```
 
 ```
+# コミットログをグラフで表示する
+$ git log --graph
+```
+
+```
 # 指定のディレクトリ、ファイルのログを表示する
 $ git log README.md
 ```
@@ -125,15 +130,17 @@ $ git checkout master
 $ git merge --no-ff MyBranch
 ```
 
-```
-# コミットログをグラフで表示する
-$ git log --graph
-```
+
 ***
 
 ### git reset
 
-### git commit --amend
+
+```
+# コミットログを修正する
+$ git commit --amend
+# エディタが開くので書き換えて保存する
+```
 
 ### git rebase -i
 
