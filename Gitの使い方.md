@@ -135,12 +135,12 @@ $ git merge --no-ff MyBranch
 
 ### git reset
 
-
+### やり直し
 ```
 # コミットログを修正する
 $ git commit --amend
-# エディタが開くので書き換えて保存する
 ```
+エディタが開くので書き換えて保存する
 
 ### git rebase -i
 
